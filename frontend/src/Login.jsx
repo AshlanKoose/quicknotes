@@ -5,7 +5,7 @@ export default function Login({ setToken }) {
   const [password, setPassword] = useState("");
 
   const handleLogin = async () => {
-    const res = await fetch("http://3.19.243.215:5000/login", {
+    const res = await fetch("http://localhost:5000/login", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",

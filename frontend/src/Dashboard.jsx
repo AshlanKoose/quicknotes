@@ -6,7 +6,7 @@ export default function Dashboard({ token }) {
 
   // 🔁 Fetch notes
   async function fetchNotes() {
-    const res = await fetch("http://3.19.243.215:5000/notes", {
+    const res = await fetch("http://localhost:5000/notes", {
       headers: {
         Authorization: token,
       },
@@ -23,7 +23,7 @@ export default function Dashboard({ token }) {
 
   // ➕ Create note
   async function createNote() {
-    const res = await fetch("http://3.19.243.215:5000/notes", {
+    const res = await fetch("http://localhost:5000/notes", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -40,7 +40,7 @@ export default function Dashboard({ token }) {
 
   // ✏️ Update note
   async function updateNote(note) {
-    await fetch(`http://3.19.243.215:5000/notes/${note.id}`, {
+    await fetch(`http://localhost:5000/notes/${note.id}`, {
       method: "PUT",
       headers: {
         "Content-Type": "application/json",
